@@ -75,8 +75,6 @@ audiora/
    Adaptez ces valeurs à votre installation locale si nécessaire.
 6. Ouvrez `http://localhost/audiora/index.php`.
 
-> **Important — base de données :** le ZIP fourni ne contient pas de fichier `.sql`. Il faut exporter la base de données utilisée par votre version fonctionnelle du projet depuis phpMyAdmin, puis ajouter cet export au dépôt (par exemple dans `database/audiora.sql`) avant que d'autres personnes puissent installer l'application. Sans le schéma SQL, l'application ne peut pas créer automatiquement ses tables.
-
 ## Configuration de Python (facultative)
 
 Le moteur TF-IDF se trouve dans `python/tfidf_engine.py`. Le contrôleur de recherche tente d'utiliser la commande `python`. Si votre système utilise une autre commande (par exemple `python3`), adaptez la constante `PYTHON_BIN` dans `controller/SearchController.php`.
